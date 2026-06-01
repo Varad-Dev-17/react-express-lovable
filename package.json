@@ -1,0 +1,34 @@
+{
+  "name": "user-dashboard-pro",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Unified dashboard project with Express and React",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "vite --config client/vite.config.js",
+    "build": "vite build --config client/vite.config.js"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "@radix-ui/react-accordion": "^1.2.12",
+    "@radix-ui/react-alert-dialog": "^1.1.15",
+    "@tanstack/react-query": "^5.83.0",
+    "@tanstack/react-router": "^1.168.25",
+    "@tanstack/react-start": "^1.167.50",
+    "axios": "^1.16.1",
+    "bootstrap": "^5.3.8",
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "mysql2": "^3.6.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.575.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.1",
+    "vite": "^7.3.1"
+  }
+}
